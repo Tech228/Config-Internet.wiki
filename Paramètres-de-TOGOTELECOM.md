@@ -3,20 +3,20 @@
 1er cas
 ------------
 
-Nom			:	tgt
-APN			:	Tgt
-Proxy			:
-Port			:
-Nom utilisateur	:	votre numéro
-Mot de passe	:	votre numéro
-Serveur			:	#777
-MMSC			:
-Proxy MMS		:
-Port MMS		:
-MCC			:	615
-MNC			:	09
-Version IP		:	IPV4
-Type d'APN		:	default
+- Nom			:	tgt
+- APN			:	Tgt
+- Proxy			:
+- Port			:
+- Nom utilisateur	:	votre numéro
+- Mot de passe	:	votre numéro
+- Serveur			:	#777
+- MMSC			:
+- Proxy MMS		:
+- Port MMS		:
+- MCC			:	615
+- MNC			:	09
+- Version IP		:	IPV4
+- Type d'APN		:	default
 
 
 2ème cas
